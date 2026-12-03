@@ -1,0 +1,298 @@
+/* In-feed trigger button matching X.com's native action bar */
+.xremind-trigger-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 2px;
+}
+
+.xremind-trigger-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34.75px;
+  height: 34.75px;
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-radius: 9999px;
+  background: transparent;
+  color: rgb(113, 118, 123);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  outline: none;
+}
+
+.xremind-trigger-btn:hover {
+  background-color: rgba(29, 155, 240, 0.12);
+  color: #1d9bf0;
+}
+
+.xremind-trigger-btn:focus-visible {
+  box-shadow: 0 0 0 2px #1d9bf0;
+}
+
+.xremind-trigger-btn.xremind-active {
+  color: #1d9bf0;
+}
+
+.xremind-trigger-btn svg {
+  width: 18.75px;
+  height: 18.75px;
+  display: block;
+  pointer-events: none;
+}
+
+/* Floating dark-mode popover matching X's native UI */
+#xremind-popover {
+  position: fixed;
+  z-index: 2147483647;
+  width: 332px;
+  background-color: #000000;
+  border: 1px solid #2f3336;
+  border-radius: 16px;
+  box-shadow: 0 0 16px rgba(255, 255, 255, 0.12), 0 12px 32px rgba(0, 0, 0, 0.85);
+  color: #e7e9ea;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  box-sizing: border-box;
+  overflow: hidden;
+  animation: xremind-fade-in 0.14s ease-out;
+}
+
+#xremind-popover *,
+#xremind-popover *::before,
+#xremind-popover *::after {
+  box-sizing: border-box;
+}
+
+@keyframes xremind-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.xremind-pop-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-bottom: 1px solid #2f3336;
+}
+
+.xremind-pop-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #e7e9ea;
+}
+
+.xremind-pop-title svg {
+  width: 18px;
+  height: 18px;
+  color: #1d9bf0;
+}
+
+.xremind-pop-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 9999px;
+  background: transparent;
+  color: #71767b;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.xremind-pop-close:hover {
+  background-color: rgba(239, 243, 244, 0.1);
+  color: #e7e9ea;
+}
+
+.xremind-pop-body {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.xremind-preview {
+  padding: 10px 12px;
+  background-color: #16181c;
+  border: 1px solid #2f3336;
+  border-radius: 12px;
+}
+
+.xremind-preview-author {
+  font-size: 13px;
+  font-weight: 700;
+  color: #e7e9ea;
+  margin-bottom: 3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.xremind-preview-handle {
+  font-weight: 400;
+  color: #71767b;
+  margin-left: 4px;
+}
+
+.xremind-preview-text {
+  font-size: 12.5px;
+  color: #b6bcc2;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  word-break: break-word;
+}
+
+.xremind-section-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #71767b;
+  margin-bottom: 6px;
+}
+
+.xremind-pills {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.xremind-pill {
+  padding: 7px 10px;
+  border-radius: 9999px;
+  border: 1px solid #2f3336;
+  background-color: #000000;
+  color: #e7e9ea;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+  text-align: center;
+}
+
+.xremind-pill:hover {
+  border-color: #1d9bf0;
+  background-color: rgba(29, 155, 240, 0.12);
+  color: #1d9bf0;
+}
+
+.xremind-pill.xremind-pill-selected {
+  border-color: #1d9bf0;
+  background-color: rgba(29, 155, 240, 0.18);
+  color: #1d9bf0;
+}
+
+.xremind-input {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #2f3336;
+  border-radius: 10px;
+  background-color: #000000;
+  color: #e7e9ea;
+  font-family: inherit;
+  font-size: 13px;
+  color-scheme: dark;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.xremind-input:focus {
+  border-color: #1d9bf0;
+}
+
+.xremind-input::placeholder {
+  color: #71767b;
+}
+
+.xremind-error {
+  font-size: 12px;
+  color: #f4212e;
+  min-height: 0;
+}
+
+.xremind-pop-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 12px 14px;
+  border-top: 1px solid #2f3336;
+}
+
+.xremind-btn-cancel {
+  padding: 8px 14px;
+  border-radius: 9999px;
+  border: 1px solid #536471;
+  background: transparent;
+  color: #e7e9ea;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.xremind-btn-cancel:hover {
+  background-color: rgba(239, 243, 244, 0.1);
+}
+
+.xremind-btn-save {
+  padding: 8px 16px;
+  border-radius: 9999px;
+  border: none;
+  background-color: #1d9bf0;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, opacity 0.15s ease;
+}
+
+.xremind-btn-save:hover {
+  background-color: #1a8cd8;
+}
+
+.xremind-btn-save:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Bottom toast confirmation on X */
+#xremind-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2147483647;
+  padding: 10px 18px;
+  border-radius: 9999px;
+  background-color: #1d9bf0;
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  pointer-events: none;
+  animation: xremind-fade-in 0.16s ease-out;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>X-Remind</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 4.5A2.5 2.5 0 0 1 7.5 2h7A2.5 2.5 0 0 1 17 4.5V9"></path>
+          <path d="M5 4.5V21l6-4 1.5 1"></path>
+          <circle cx="16.5" cy="16.5" r="5"></circle>
+          <path d="M16.5 14v2.5l1.7 1"></path>
+        </svg>
+        <h1 class="brand-title">X-Remind</h1>
+      </div>
+      <span id="due-pill" class="due-pill hidden">0 Due</span>
+    </header>
+
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle>
+        <path d="m20 20-3.5-3.5"></path>
+      </svg>
+      <input
+        id="search-input"
+        class="search-input"
+        type="search"
+        placeholder="Search keyword, @handle, or note..."
+        autocomplete="off"
+      />
+      <button id="search-clear" class="search-clear hidden" type="button" aria-label="Clear search">×</button>
+    </div>
+
+    <nav class="tabs" role="tablist" aria-label="Reminder categories">
+      <button class="tab active" role="tab" data-tab="due" aria-selected="true">
+        <span>Due</span>
+        <span class="tab-count" id="count-due">0</span>
+      </button>
+      <button class="tab" role="tab" data-tab="upcoming" aria-selected="false">
+        <span>Upcoming</span>
+        <span class="tab-count" id="count-upcoming">0</span>
+      </button>
+      <button class="tab" role="tab" data-tab="done" aria-selected="false">
+        <span>Completed</span>
+        <span class="tab-count" id="count-done">0</span>
+      </button>
+    </nav>
+
+    <main id="reminder-list" class="list" role="tabpanel"></main>
+
+    <footer class="footer">
+      Click the clock-bookmark icon under any post on <strong>x.com</strong>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
