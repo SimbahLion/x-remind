@@ -8,6 +8,7 @@
 **X-Remind** is a lightweight, privacy-first Chrome Extension (Manifest V3) that turns X.com bookmarks into scheduled reminders. Instead of letting saved threads disappear into a bookmark graveyard, X-Remind lets you pick an exact review date and time right from your feed and triggers a browser notification when it is time to read them.
 
 ---
+Chrome extension:
 https://chromewebstore.google.com/detail/lgeclebdofdimepfapjhhjagmflpojjc?utm_source=item-share-cb
 
 ## Features
