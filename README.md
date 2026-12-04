@@ -9,7 +9,7 @@
 
 ---
 Chrome extension:
-https://chromewebstore.google.com/detail/lgeclebdofdimepfapjhhjagmflpojjc?utm_source=item-share-cb
+https://chromewebstore.google.com/detail/x-remind/lgeclebdofdimepfapjhhjagmflpojjc
 
 ## Features
 
